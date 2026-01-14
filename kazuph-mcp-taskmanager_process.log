@@ -1,0 +1,7 @@
+[2026-01-14] [INFO] 开始处理项目 kazuph-mcp-taskmanager
+[2026-01-14] [INFO] 项目类型: Node.js MCP服务端项目
+[2026-01-14] [INFO] 传输协议: stdio
+[2026-01-14] [INFO] 项目状态: 正常，未过期
+[2026-01-14] [INFO] 修改package.json: name从@kazuph/mcp-taskmanager改为@iflow-mcp/kazuph-mcp-taskmanager
+[2026-01-14] [INFO] 依赖安装完成，构建成功
+[2026-01-14] [INFO] 本地测试成功，检测到10个工具
